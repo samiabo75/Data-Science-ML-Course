@@ -66,3 +66,6 @@ print("שלום", name)
 
 ## נקודת עצירה
 אין להתקין TensorFlow, Keras או Ursina במסגרת פרק זה. פרק 2 יתחיל רק לאחר השלמת ספר הלמידה העמוקה ובהוראה מפורשת של המשתמש.
+
+## עדכון סטטוס העלאה — 09.12.2026
+הקובץ [Noa_PyCharm_Installation_Guide_HE.pdf](Noa_PyCharm_Installation_Guide_HE.pdf) נמצא במאגר ואומת מול המקור המקומי לפי גודל ו־Git blob SHA. הוראות ההעלאה הידנית לעיל אינן נדרשות עוד.
